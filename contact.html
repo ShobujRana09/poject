@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Pharmapedia</title>
+    <!-- আপনার মেইন সিএসএস ফাইলটি লিঙ্ক করা হলো -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* কন্টাক্ট পেজের জন্য বিশেষ কিছু স্টাইল */
+        .team-section {
+            padding: 80px 0;
+            background-color: #f4f7f6;
+            min-height: 100vh;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .team-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .team-card:hover {
+            transform: translateY(-10px);
+        }
+        .team-card img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 4px solid #e4e4e4;
+        }
+        .team-card h3 {
+            margin-bottom: 10px;
+            color: #201212;
+        }
+        .team-card p {
+            color: #160d0d;
+            font-size: 0.9rem;
+        }
+        .leader-border {
+            border: 3px solid #e4e4e4 !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- নেভিগেশন বার -->
+    <header>
+        <nav class="navbar container">
+            <div class="logo">Pharma<span>pedia</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#vlog-grid">Vlog Grid</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="team-section">
+        <div class="container">
+            <h1 style="text-align: center; color: #001f3f;">Meet Our Expert Team</h1>
+            <p style="text-align: center; color: #666;">We are a group of developers from Eastern University working on Pharmapedia.</p>
+
+            <div class="team-grid">
+                
+                <!-- ১. আপনি (Lead Developer) -->
+                <div class="team-card leader-border">
+                    <img src="images/shobuj.jpg" alt="Shobuj">
+                    <h3>Shobuj Rana</h3>
+                    <p><strong>Lead Developer & Captain</strong></p>
+                    <p>Email: <a href="mailto:mdshobuj3311@email.com" style="color: #403939; text-decoration: none;">mdshobuj3311@gmail.com</a></p>
+                </div>
+
+                <!-- ২. মেম্বার ২ -->
+                <div class="team-card">
+                    <img src="images/member2.jpg" alt="Member 2">
+                    <h3>Shahriar Joy</h3>
+                    <p>Web Designer</p>
+                    <p>Email: <a href="mailto:email@example.com" style="color: #000000; text-decoration: none;">email@example.com</a></p>
+                </div>
+
+                <!-- ৩. মেম্বার ৩ -->
+                <div class="team-card">
+                    <img src="images/member3.jpg" alt="Member 3">
+                    <h3>Noman Bin Sayeed</h3>
+                    <p>Security Specialist</p>
+                    <p>Email: <a href="mailto:email@example.com" style="color: #000000; text-decoration: none;">email@example.com</a></p>
+                </div>
+
+                <!-- ৪. মেম্বার ৪ -->
+                <div class="team-card">
+                    <img src="images/member4.jpg" alt="Member 4">
+                    <h3>Naimur Rahman</h3>
+                    <p>Content Researcher</p>
+                    <p>Email: <a href="mailto:email@example.com" style="color: #000000; text-decoration: none;">email@example.com</a></p>
+                </div>
+
+                <!-- ৫. মেম্বার ৫ -->
+                <div class="team-card">
+                    <img src="images/member5.jpg" alt="Member 5">
+                    <h3>Anfal Bin Nabil</h3>
+                    <p>Database Manager</p>
+                    <p>Email: <a href="mailto:email@example.com" style="color: #000000; text-decoration: none;">email@example.com</a></p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer style="text-align: center; padding: 40px 0; background: #001f3f; color: white;">
+        &copy; 2026 Pharmapedia | Student Project
+    </footer>
+
+</body>
+</html>

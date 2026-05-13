@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmapedia | Medical Vlog</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Pharma<span>pedia</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#vlog-grid">Vlog Grid</a></li>
+            <!-- এই কোডটি আপনার মেনু বারে বসান -->
+            <!-- index.html এর নেভিগেশন বারে এই পরিবর্তনটি করুন -->
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content" data-aos="fade-right">
+            <h1>Decoding Medicines</h1>
+            <p>Your trusted digital library for pharmacology. We explain medicines through simple, expert-led video vlogs.</p>
+            <a href="#vlog-grid" class="cta-btn">Start Watching</a>
+        </div>
+        <div class="video-box" style="overflow: hidden; border-radius: 24px; border: 8px solid white;">
+    <!-- প্লে বাটন সরিয়ে আপনার সেভ করা banner.png ছবি এখানে দেওয়া হলো -->
+            <img src="images/banner.png" alt="Pharmapedia Banner" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+    </header>
+
+    <section class="grid-section" id="vlog-grid">
+        <h2 data-aos="fade-up">Latest Medical Vlogs</h2>
+        
+        <!-- CSS Toggle -->
+        <input type="checkbox" id="show-more-trigger">
+        
+        <div class="medicine-grid">
+            <!-- Row 1 (Visible) -->
+           <!-- ১. Pembrolizumab কার্ড (এটি Row 1 এর প্রথম কার্ড হবে) -->
+            <div class="card" data-aos="fade-up">
+                <div class="card-img">
+                    <img src="images/pembrolizumab.jpg" alt="Pembrolizumab">
+                </div>
+                <div class="card-body">
+                 <h3>Pembrolizumab Guide</h3>
+                    <p>A deep dive into how immunotherapy is changing cancer care.</p>
+                  <a href="pembrolizumab.html" class="view-btn">View Details</a>
+                 </div>
+            </div>
+            <!-- ২. Apixaban কার্ড -->
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-img">
+                    <img src="images/apixaban.webp" alt="Apixaban">
+                </div>
+                <div class="card-body">
+                 <h3>Apixaban (Eliquis)</h3>
+                    <p>A comprehensive guide on preventing blood clots and strokes.</p>
+                    <a href="apixaban.html" class="view-btn">View Details</a>
+                </div>
+            </div>
+            <!-- ৩. Atorvastatin কার্ড -->
+            <div class="card" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-img">
+                    <img src="images/atorvastatin.webp" alt="Atorvastatin">
+                </div>
+                <div class="card-body">
+                    <h3>Atorvastatin (Lipitor)</h3>
+                    <p>Expert insights on lowering bad cholesterol and heart health.</p>
+                    <a href="atorvastatin.html" class="view-btn">View Details</a>
+                </div>
+            </div>
+            <!-- ৪. Levothyroxine (এটি প্রথম extra-card) -->
+            <div class="card extra-card" data-aos="fade-up">
+                <div class="card-img">
+                    <img src="images/levothyroxine.avif" alt="Levothyroxine">
+                </div>
+                <div class="card-body">
+                    <h3>Levothyroxine Guide</h3>
+                    <p>Understanding thyroid hormone replacement and metabolic health.</p>
+                    <a href="levothyroxine.html" class="view-btn">View Details</a>
+                </div>
+            </div>
+            <!-- ৫. Metformin (এটি দ্বিতীয় extra-card) -->
+            <div class="card extra-card" data-aos="fade-up">
+                <div class="card-img">
+                    <img src="images/metformin.jpg" alt="Metformin">
+                </div>
+                <div class="card-body">
+                    <h3>Metformin Guide</h3>
+                    <p>A comprehensive look at blood sugar management and diabetes care.</p>
+                    <a href="metformin.html" class="view-btn">View Details</a>
+                </div>
+            </div>
+            <!-- Row 2 & 3 (Hidden until clicked) -->
+            <!-- Add 12 more cards with class 'extra-card' here -->
+            <!-- ৬. Amlodipine (এটি ৩য় extra-card) -->
+            <div class="card extra-card" data-aos="fade-up">
+                <div class="card-img">
+                    <img src="images/amlodipine.jpg" alt="Amlodipine">
+                </div>
+                <div class="card-body">
+                    <h3>Amlodipine Guide</h3>
+                    <p>Expert tips on blood pressure management and cardiovascular health.</p>
+                    <a href="amlodipine.html" class="view-btn">View Details</a>
+                </div>
+            </div>
+            <!-- ৭. Amoxicillin (এটি ৪র্থ extra-card) -->
+            <div class="card extra-card" data-aos="fade-up">
+                <div class="card-img">
+                    <img src="images/amoxicillin.jpg" alt="Amoxicillin">
+                </div>
+                <div class="card-body">
+                    <h3>Amoxicillin Guide</h3>
+                    <p>A deep dive into bacterial infections and responsible antibiotic use.</p>
+                    <a href="amoxicillin.html" class="view-btn">View Details</a>
+                </div>
+            </div>
+            <!-- ৮. Omeprazole (এটি ৫ম extra-card) -->
+            <div class="card extra-card" data-aos="fade-up">
+                <div class="card-img">
+                    <img src="images/omeprazole.jpg" alt="Omeprazole">
+                </div>
+                <div class="card-body">
+                    <h3>Omeprazole (Prilosec)</h3>
+                    <p>Understanding acid reflux treatment and stomach health maintenance.</p>
+                    <a href="omeprazole.html" class="view-btn">View Details</a>
+                </div>
+            </div>
+            <!-- ৯. Lisinopril (এটি ৬ষ্ঠ extra-card) -->
+            <div class="card extra-card" data-aos="fade-up">
+                <div class="card-img">
+                    <img src="images/lisopril.jpg" alt="Lisinopril">
+                </div>
+                <div class="card-body">
+                    <h3>Lisinopril (Prinivil)</h3>
+                    <p>A comprehensive guide on managing hypertension and protecting heart function.</p>
+                    <a href="lisinopril.html" class="view-btn">View Details</a>
+                </div>
+            </div>
+            <!-- ১০. Albuterol (এটি ৭ম extra-card) -->
+            <div class="card extra-card" data-aos="fade-up">
+                <div class="card-img">
+                    <img src="images/albuterol.jpg" alt="Albuterol">
+                </div>
+                <div class="card-body">
+                    <h3>Albuterol (Ventolin)</h3>
+                    <p>Essential guidance on using rescue inhalers for asthma and respiratory relief.</p>
+                    <a href="albuterol.html" class="view-btn">View Details</a>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="btn-wrapper">
+            <label for="show-more-trigger" class="more-btn">Show More Vlogs</label>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Pharmapedia | Expert Medical Information</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+    <footer id="contact-info" style="background: var(--navy); color: white; padding: 3rem 0; text-align: center; border-top: 5px solid var(--accent-green);">
+        <div class="container">
+            <h2 style="margin-bottom: 1rem;">Contact the Developer</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 0.5rem;"><strong>Name:</strong> Shobuj</p>
+            <p style="font-size: 1.2rem;"><strong>Email:</strong> <a href="mdshobuj3311@email.com" style="color: var(--accent-green); text-decoration: none;">mdshobuj3311@email.com</a></p>
+        
+            <div style="margin-top: 2rem; opacity: 0.7; font-size: 0.9rem;">
+                &copy; 2026 Pharmapedia | Eastern University Student Project
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
